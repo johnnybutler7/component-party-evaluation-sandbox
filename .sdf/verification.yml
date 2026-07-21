@@ -1,0 +1,11 @@
+version: 1
+commands:
+  - name: production-build
+    command: "pnpm build"
+    required: true
+  - name: quality-checks
+    command: "pnpm check:ci"
+    required: true
+  - name: unit-tests
+    command: "pnpm test:unit"
+    required: true
